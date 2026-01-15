@@ -21,13 +21,14 @@ function Slide01() {
                         </h2>
                         {/* Botões de ação */}
                         <div className="mt-10 flex gap-4 justify-center">
+                            
                             {/* Botão que leva para a página Sobre Nós */}
-                            <button
+                            {/* <button
                                 onClick={scrollToSection}
                                 className="px-4 py-2 rounded-3xl lg:rounded-full bg-white/25 hover:bg-white/85 border border-white transition"
                             >
                                 Sobre Nós
-                            </button>
+                            </button> */}
 
                             {/* Modal de cadastro de exercícios */}
                             {/*<div className="flex justify-around gap-4">

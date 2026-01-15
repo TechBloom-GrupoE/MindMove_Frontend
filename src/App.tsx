@@ -19,6 +19,7 @@ import FormExercicios from "./components/exercicios/formexercicios/FormExercicio
 import DeletarExercicios from "./components/exercicios/deletarexercicios/DeletarExercicios"
 import SobreNos from "./pages/sobrenos/SobreNos"
 import HomeOpen from "./pages/homeopen/HomeOpen"
+import HomePrivate from "./pages/homeprivate/HomePrivate"
 
 
 function App() {
