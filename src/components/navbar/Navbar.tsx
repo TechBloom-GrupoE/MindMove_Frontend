@@ -70,11 +70,11 @@ function Navbar({
               <Link to='/perfil'>
                 <UserCircleIcon size={26} weight="bold" className="text-emerald-600 hover:text-emerald-900 transition" />
               </Link>
-              
+
               <Link to='/' onClick={logout}>
                 <SignOutIcon size={26} weight="bold" className="text-emerald-600 hover:text-emerald-900 transition" />
               </Link>
-              
+
             </div>
           </nav>
         </div >
@@ -124,3 +124,4 @@ function Navbar({
 }
 
 export default Navbar
+
