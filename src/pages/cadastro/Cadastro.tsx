@@ -83,7 +83,7 @@ function Cadastro() {
 
 
   return (
-	  <div className="bg-[#DCF0EE] min-h-screen w-full flex flex-col justify-center items-center px-4">
+	  <div className="bg-[#DCF0EE] min-h-screen w-full flex flex-col justify-center py-8  items-center px-4">
 		  <Link to="/">
 			  <img src="https://ik.imagekit.io/dijdduf7u/Projeto%20Integrador/Imagem_do_WhatsApp_de_2025-10-23_as_20.05.56_f90a357b%20-%20Editado.png"
 				  alt=""
@@ -95,13 +95,14 @@ function Cadastro() {
           max-w-2xl 
           rounded-2xl 
           flex flex-col 
-          gap-4 
-          p-8 
+          gap-1.5
+          p-8
+		  mt-4
           sm:p-12 
           mb-10 " 
         onSubmit={cadastrarNovoUsuario}>
-          <h2 className="text-3xl sm:text-4xl text-center">Crie sua conta</h2>
-          <p className="text-center text-xl sm:text-2xl text-emerald-600">Comece sua jornada de bem-estar!</p>
+          <h2 className="text-3xl sm:text-3xl text-center">Crie sua conta</h2>
+          <p className="text-center text-xl sm:text-xl text-emerald-600">Comece sua jornada de bem-estar!</p>
 					<div className="flex flex-col w-full">
 						<label htmlFor="nome">Nome</label>
 						<input
@@ -223,14 +224,19 @@ function Cadastro() {
                 }
           </button>
           <p className="text-center text-lg sm:text-xl">Já tem uma conta? {' '}
-            <Link to='/'>
-              
-                
+            <Link to='/login'>   
               <span className="text-emerald-600 hover:text-emerald-800 hover:font-bold cursor-pointer">
                 Entrar 
                 </span>
             </Link>
             </p>
+			<p className="text-center text-lg sm:text-xl">Não é isso que estava procurando? {' '}
+            <Link to="/">
+              <span className="text-emerald-600 hover:text-emerald-800 hover:font-bold cursor-pointer transition">
+                Voltar
+              </span>
+            </Link>
+          </p>
         </form>
       </div>
   )

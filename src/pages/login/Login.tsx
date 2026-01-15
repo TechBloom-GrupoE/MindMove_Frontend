@@ -103,6 +103,13 @@ function Login() {
                 Cadastre-se
               </span>
             </Link>
+			</p>
+			<p className="text-center text-lg sm:text-xl">Não é isso que estava procurando? {' '}
+            <Link to="/">
+              <span className="text-emerald-600 hover:text-emerald-800 hover:font-bold cursor-pointer transition">
+                Voltar
+              </span>
+            </Link>
           </p>
         </form>
       </div>
