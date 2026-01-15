@@ -18,6 +18,7 @@ import ListarExercicios from "./components/exercicios/listarexercicios/ListarExe
 import FormExercicios from "./components/exercicios/formexercicios/FormExercicios"
 import DeletarExercicios from "./components/exercicios/deletarexercicios/DeletarExercicios"
 import SobreNos from "./pages/sobrenos/SobreNos"
+import HomeOpen from "./pages/homeopen/HomeOpen"
 
 
 function App() {
@@ -37,6 +38,7 @@ function App() {
         <AuthProvider>
           <ToastContainer />
           <BrowserRouter>
+
             <Navbar
               menuState={menuState}
               onMenuToggle={handleMenuToggle}
@@ -45,7 +47,8 @@ function App() {
 
             <div>
               <Routes>
-                <Route path="/" element={<Login />} />
+                <Route path="/" element={<HomeOpen />} />
+                <Route path="/login" element={<Login />} />
                 <Route path="/home" element={<Home />} />
                 <Route path='/categorias' element={<ListarCategorias />} />
                 <Route path="/cadastrarcategoria" element={<FormCategoria />} />

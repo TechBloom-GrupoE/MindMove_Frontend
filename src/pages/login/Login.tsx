@@ -33,8 +33,9 @@ function Login() {
   return (
     <div className="bg-[#DCF0EE] w-full min-h-screen flex justify-center items-center px-4">
       <div className="flex items-center justify-center flex-col w-full">
-        <img src="https://ik.imagekit.io/gwm5ha4ws/Group%2016.svg" alt="" 
-        className="mt-10 w-32 sm:w-40 md:w-48 lg:w-56"/>
+		<Link to="/">
+        <img src="https://ik.imagekit.io/gwm5ha4ws/Group%2016.svg" alt="" className="mt-10 w-32 sm:w-40 md:w-48 lg:w-56"/>
+        </Link>
         <form className="bg-white 
             w-full 
             max-w-lg 

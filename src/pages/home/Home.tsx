@@ -2,6 +2,7 @@
 //import ModalExercicio from "../../components/modalexercicio/ModalExercicio"
 // Importa Link para navegação entre páginas
 import Carrossel from "../../components/carrossel/Carrossel";
+import Footer from "../../components/footer/Footer";
 import SobreNos from "../sobrenos/SobreNos"
 
 function Home() {
@@ -60,6 +61,7 @@ function Home() {
                 <div id="secao-sobrenos">
                 <SobreNos />
                 </div>
+                
         </>
     )
 }

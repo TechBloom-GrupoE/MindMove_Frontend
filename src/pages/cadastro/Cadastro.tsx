@@ -83,10 +83,13 @@ function Cadastro() {
 
 
   return (
-    		<div className="bg-[#DCF0EE] min-h-screen w-full flex flex-col justify-center items-center px-4">
-
-        <img src="https://ik.imagekit.io/gwm5ha4ws/Group%2016.svg" alt="" 
-        className="w-32 sm:w-40 md:w-48 lg:w-56 mb-6"/>
+	  <div className="bg-[#DCF0EE] min-h-screen w-full flex flex-col justify-center items-center px-4">
+		  <Link to="/">
+			  <img src="https://ik.imagekit.io/dijdduf7u/Projeto%20Integrador/Imagem_do_WhatsApp_de_2025-10-23_as_20.05.56_f90a357b%20-%20Editado.png"
+				  alt=""
+				  className="w-18 hover:opacity-80 transition"
+			  />
+		  </Link>
         <form className="bg-white 
           w-full 
           max-w-2xl 
